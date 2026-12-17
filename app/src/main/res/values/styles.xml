@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TVKat4" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowBackground">@color/tv_bg_dark</item>
+        <item name="android:textColor">@color/tv_text_primary</item>
+        <item name="colorPrimary">@color/tv_accent_blue</item>
+        <item name="colorPrimaryDark">@color/tv_bg_dark</item>
+        <item name="colorAccent">@color/tv_accent_cyan</item>
+    </style>
+
+    <style name="DarkAlertDialog" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="android:textColorPrimary">@color/tv_text_primary</item>
+        <item name="colorAccent">@color/tv_accent_cyan</item>
+    </style>
+</resources>
